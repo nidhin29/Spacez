@@ -1,16 +1,10 @@
-# interview
+# ✨ Spacez 
 
-A new Flutter project.
+## 🚀 Getting Started
 
-## Getting Started
+### Prerequisites
 
-This project is a starting point for a Flutter application.
+* Flutter SDK installed (version compatible with `sdk: ^3.8.1` or newer).
+* Dart SDK.
+* An IDE (e.g., VS Code or Android Studio) with Flutter and Dart plugins.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
